@@ -1,0 +1,26 @@
+.img-fluid {
+    max-width: 100%;
+    height: 650px;
+    width: 1000px;
+}
+
+body {
+    overflow: hidden; 
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: #f8f9fa;
+    text-align: center;
+    padding: 10px 0;
+}
+
+.feedback-message {
+    transition: opacity 0.5s ease;
+}
+
+.feedback-message.fade-out {
+    opacity: 0;
+}

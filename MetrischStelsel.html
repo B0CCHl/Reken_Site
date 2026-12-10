@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metrisch Stelsel</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+        integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+    <link rel="stylesheet" href="MetrischStelsel.css">
+    <link rel="icon" href="./kaya_crying.png">
+
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="Main.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="TafelApp.html">Tafel App</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="MetrischStelsel.html">Metrisch Stelsel</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div>
+        <div class="row">
+            <div class="col">
+                <img src="kaya_crying.png" class="img-fluid" alt="kaya crying">
+            </div>
+            <div class="col">
+                <div class="card">
+                    <div class="card-header">
+                        Metrisch Stelsel
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Test je kennis van het metrisch stelsel</h5>
+                        <p class="card-text"></p>
+                        <form method="get" class="row g-3 align-items-center">
+                            <select class="form-select" aria-label="Default select example" id="MetrischSelect">
+                                <option selected id="Kies een eenheid">Kies een eenheid</option>
+                                <option value="lengte" id="lengte">lengte</option>
+                                <option value="oppervlakte" id="oppervlakte">oppervlakte</option>
+                                <option value="inhoud" id="inhoud">Inhoud</option>
+                            </select>
+                            <div class="col-auto">
+                                <input type="number" id="RandomMetrischInvoer" name="Metrisch" class="form-control"
+                                    min="1" required aria-label="Metrisch" disabled>
+                                <span class="input-group-text" id="RandomEenheid"></span>
+                            </div>
+                            <div class="input-group mb-3">
+                                <input type="number" step="any" class="form-control" placeholder="Voer hier je antwoord in"
+                                    id="MetrischAntwoord" aria-label="Antwoord"
+                                    aria-describedby="basic-addon2">
+                                <span class="input-group-text" id="Eenheid"></span>
+                            </div>
+                            <div class="col-auto">
+                                <button type="button" class="btn btn-primary" id="CheckAntwoord" onclick="Check_Antwoord()">Check je
+                                    antwoord</button>
+                            </div>
+                            <div class="col-auto">
+                                <button type="button" class="btn btn-primary" id="genereer_vraag" onclick="genereerVraag(), genereerEenheid()">genereer nieuwe vraag</button>
+                            </div>
+
+                            <div id="Metrischoutput"></div>
+                        </form>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col">
+                <img src="MetrischStelsel.jpeg" class="img-fluid" alt="Metrisch Stelsel">
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center p-3 mt-5">
+        <p>&copy; Wij gaan NIET uw wachtwoorden stelen!</p>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz"
+        crossorigin="anonymous"></script>
+
+    <script src="MetrischStelsel2.js"></script>
+</body>
+
+</html>
