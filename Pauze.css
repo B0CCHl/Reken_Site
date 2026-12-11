@@ -1,18 +1,4 @@
-#knop {
-    margin-top: 20px;
-    margin-bottom: 20px;
-    margin-left: 20px;
-    margin-right: 20px;
-}
-
-#Linkjes {
-    margin-top: 200px;
-    margin-bottom: 20px;
-    margin-left: 40px;
-    margin-right: 20px;
-}
-
-table, th, td {
+table tr td, table tr th{
     border: 2px solid black;
     padding: 10px;
 }
